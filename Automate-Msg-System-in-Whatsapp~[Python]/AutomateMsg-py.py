@@ -1,5 +1,5 @@
-import pywhatkit as kit
-import pyautogui
+import pywhatkit as kit # type: ignore
+import pyautogui # type: ignore
 import time
 
 contacts = ["+91xxxxxxxxxx", "+91xxxxxxxxxx", "+91xxxxxxxxxx", "+91xxxxxxxxxx", "+91xxxxxxxxxx"]
